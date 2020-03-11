@@ -43,7 +43,7 @@ for filename in filelist:
     IPA.Profile.FindCenterBeforeGetProfile = True
     #GetProfile前にスポット検索したい場合は以下をTrueに。したくない場合はFalseに。
     IPA.Profile.FindSpotsBeforeGetProfile = True
-    #GetProfile後にプロファイルをファイル保存したい場合は以下をTrueに。したくない場合はFalseに。
+    #GetProfile後にプロファイルを保存したい場合は以下をTrueに。したくない場合はFalseに。
     IPA.Profile.SaveProfileAfterGetProfile = True
     #CSV形式で保存したい場合は以下をTrueに。他にもSaveProfileAsTSV, SaveProfileAsPDIがある。
     IPA.Profile.SaveProfileAsCSV =True
