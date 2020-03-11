@@ -2,8 +2,10 @@ IPAnalyzerでは、Pythonによるマクロ(作業の自動化)を組むこと�
 
 以下のマクロ例は、IPAnalyzerのMacro ウィンドウにコピペして使用することが出来ます。
 
-* 同一フォルダ内の複数のファイルを一次元プロファイルに変換し保存する (ファイルが単一画像を含む場合)
+
 ```python
+# 同一フォルダ内の複数のファイルを一次元プロファイルに変換し保存したい (ファイルが単一画像を含む場合)
+
 #まずファイルの名前(複数可)を取得
 filelist = IPA.File.GetFileNames()
 #filelistをfor文で回す
@@ -23,8 +25,10 @@ for filename in filelist:
     #GetProfileを実行し、指定したファイル名でにプロファイルをファイル保存。
     IPA.Profile.GetProfile(filename)
 ```
-* 同一フォルダ内の複数のファイルを一次元プロファイルに変換し保存する(ファイルが複数一画像を含む場合)
+
 ```python
+# 同一フォルダ内の複数のファイルを一次元プロファイルに変換し保存したい(ファイルが複数一画像を含む場合)
+
 # まずファイルの名前(複数可)を取得
 filelist = IPA.File.GetFileNames()
 # 上記のfilelistをfor文で回す
@@ -48,8 +52,9 @@ for filename in filelist:
       #GetProfileを実行し、指定したファイル名でにプロファイルをファイル保存。
       IPA.Profile.GetProfile(filename + '_' + str(num))
 ```
-* 同一フォルダ内の複数のファイル(stl, hisなど)を一度にtiffフォーマット変換したい
+
 ```python
+# 同一フォルダ内の複数のファイル(stl, hisなど)を一度にtiffフォーマット変換したい
 # IPA.File.GetFileNames() でファイル(複数可)を取得
 filelist = IPA.File.GetFileNames()
 # 上記のfilelistをfor文で回す
