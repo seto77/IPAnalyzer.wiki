@@ -1,4 +1,5 @@
 1. 複数のファイルを
+
 #まずファイルの名前(複数可)を取得
 filelist = IPA.File.GetFileNames()
 
