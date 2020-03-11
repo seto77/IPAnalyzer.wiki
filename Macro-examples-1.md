@@ -1,5 +1,5 @@
 1. 複数のファイルを選択し、
-
+```python
 #まずファイルの名前(複数可)を取得
 filelist = IPA.File.GetFileNames()
 
