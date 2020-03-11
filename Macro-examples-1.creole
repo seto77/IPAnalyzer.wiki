@@ -1,10 +1,9 @@
 1. 複数のファイルを選択し、
 
 #まずファイルの名前(複数可)を取得
-
 filelist = IPA.File.GetFileNames()
 
-#上記のfilelistをfor文で回す
+#filelistをfor文で回す
 for filename in filelist:
 
   #拡張子がstlの場合
