@@ -44,7 +44,7 @@ for filename in filelist:
       #GetProfileを実行し、指定したファイル名でにプロファイルをファイル保存。
       IPA.Profile.GetProfile(filename + '_' + str(num))
 ```
-###同一フォルダ内の複数のデータ(stl, hisなど)を一度にtiffフォーマット変換したい
+### 同一フォルダ内の複数のデータ(stl, hisなど)を一度にtiffフォーマット変換したい
 ```python
 # IPA.File.GetFileNames() でファイル(複数可)を取得
 filelist = IPA.File.GetFileNames()
