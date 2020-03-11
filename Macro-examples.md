@@ -21,7 +21,7 @@ for filename in filelist:
     IPA.Profile.FindSpotsBeforeGetProfile = True
     #GetProfile後にプロファイルをファイル保存したい場合はTrueに。したくない場合はFalseに。
     IPA.Profile.SaveProfileAfterGetProfile = True
-    #CSV形式で保存したい場合はTrueに。他には、SaveProfileAsTSV, SaveProfileAsPDIがある。
+    #CSV形式で保存したい場合はTrueに。他にもSaveProfileAsTSV, SaveProfileAsPDIがある。
     IPA.Profile.SaveProfileAsCSV =True
     #GetProfileを実行し、指定したファイル名でにプロファイルをファイル保存。
     IPA.Profile.GetProfile(filename)
@@ -45,7 +45,7 @@ for filename in filelist:
     IPA.Profile.FindSpotsBeforeGetProfile = True
     #GetProfile後にプロファイルをファイル保存したい場合は以下をTrueに。したくない場合はFalseに。
     IPA.Profile.SaveProfileAfterGetProfile = True
-    #CSV形式で保存したい場合は以下をTrueに。他には、SaveProfileAsTSV, SaveProfileAsPDIがある。
+    #CSV形式で保存したい場合は以下をTrueに。他にもSaveProfileAsTSV, SaveProfileAsPDIがある。
     IPA.Profile.SaveProfileAsCSV =True
     #含まれている画像の数 (IPA.Sequential.Count)だけループを回す 
     for num in range(IPA.Sequential.Count):
