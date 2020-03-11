@@ -1,4 +1,4 @@
-### 複数のファイルを選択し、それらを一次元プロファイルに変換し保存する
+### 複数のファイルを選択し、それらを一次元プロファイルに変換し保存する (ファイルが単一画像を含む場合)
 ```python
 #まずファイルの名前(複数可)を取得
 filelist = IPA.File.GetFileNames()
@@ -19,4 +19,28 @@ for filename in filelist:
     #GetProfileを実行し、指定したファイル名でにプロファイルをファイル保存。
     IPA.Profile.GetProfile(filename)
 ```
-1. 
+### 複数のファイルを選択し、それらを一次元プロファイルに変換し保存する(ファイルが複数一画像を含む場合)
+```python
+# まずファイルの名前(複数可)を取得
+filelist = IPA.File.GetFileNames()
+# 上記のfilelistをfor文で回す
+for filename in filelist:
+  #拡張子がhisの場合
+  if filename.endswith('.his'):
+    # ファイルを読み込む
+    IPA.File.ReadImage(filename) 
+    #GetProfile前に中心検索したい場合は以下をTrueに。したくない場合はFalseに。
+    IPA.Profile.FindCenterBeforeGetProfile = True
+    #GetProfile前にスポット検索したい場合は以下をTrueに。したくない場合はFalseに。
+    IPA.Profile.FindSpotsBeforeGetProfile = True
+    #GetProfile後にプロファイルをファイル保存したい場合は以下をTrueに。したくない場合はFalseに。
+    IPA.Profile.SaveProfileAfterGetProfile = True
+    #CSV形式で保存したい場合は以下をTrueに。他には、SaveProfileAsTSV, SaveProfileAsPDIがある。
+    IPA.Profile.SaveProfileAsCSV =True
+    #含まれている画像の数 (IPA.Sequential.Count)だけループを回す 
+    for num in range(IPA.Sequential.Count):
+      #インデックスを指定
+      IPA.Sequential.SelectedIndex = num
+      #GetProfileを実行し、指定したファイル名でにプロファイルをファイル保存。
+      IPA.Profile.GetProfile(filename + '_' + str(num))
+```
