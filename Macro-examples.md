@@ -57,6 +57,7 @@ for filename in filelist:
 
 ```python
 # 同一フォルダ内の複数のファイル(stl, hisなど)を一度にtiffフォーマット変換したい
+
 # IPA.File.GetFileNames() でファイル(複数可)を取得
 filelist = IPA.File.GetFileNames()
 # 上記のfilelistをfor文で回す
