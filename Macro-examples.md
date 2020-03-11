@@ -44,3 +44,18 @@ for filename in filelist:
       #GetProfileを実行し、指定したファイル名でにプロファイルをファイル保存。
       IPA.Profile.GetProfile(filename + '_' + str(num))
 ```
+###同一フォルダ内の複数のデータ(stl, hisなど)を一度にtiffフォーマット変換したい
+```python
+# IPA.File.GetFileNames() でファイル(複数可)を取得
+filelist = IPA.File.GetFileNames()
+# 上記のfilelistをfor文で回す
+for filename in filelist:
+  #拡張子がhisの場合
+  if filename.endswith('.his'):
+    IPA.File.ReadImage(filename) # ファイルを読み込む
+    IPA.File.SaveImageAsTIFF(filename.replace('.his','.tif')) # tif形式で保存
+  #拡張子がstlの場合
+  if filename.endswith('.stl'):
+    IPA.File.ReadImage(filename) # ファイルを読み込む
+    IPA.File.SaveImageAsTIFF(filename.replace('.stl','.tif')) # tif形式で保存
+```
