@@ -55,7 +55,9 @@ Search rangeの値を大きくすると、試行回数が多くなり1サイク�
 
 ## No1, No2, ...
 そのサイクルにおける評価値のベスト5が表示されます。各サイクルにおけるベスト5の評価値が下の方に表示されます。最初の内はどんどん下がっていきますが、最適値に近づくと収束していきます。評価値Rの計算式は以下の通りです。
-![image](https://user-images.githubusercontent.com/44538886/180198715-04479da0-91dc-489b-b6b5-d80c2f88ea33.png)
+
+<img src="https://user-images.githubusercontent.com/44538886/180198715-04479da0-91dc-489b-b6b5-d80c2f88ea33.png" width="400">
+
 𝐻は、バックグラウンド減算後のピークの高さです。
 
 
