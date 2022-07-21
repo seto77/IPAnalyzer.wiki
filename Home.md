@@ -1,1 +1,5 @@
 Welcome to the IPAnalyzer wiki!
+
+IPAnalyzerの作者の瀬戸です。無計画にいろいろな機能を詰め込んでいった結果、ずいぶんと分かりにくいソフトになってしまいました。
+
+このwikiページでは、IPAnalyzerのケーススタディーを掲載しております。
