@@ -22,10 +22,13 @@ Get profileでプロファイルを表示させる。
 
 # オプション
 <img src="https://user-images.githubusercontent.com/44538886/180196763-e707ea11-5594-4cfe-876b-6d7d28b775e8.png" width="400">
+
 ## Fitting range
 各ピークに対してフィッティングする角度範囲を指定します。
+
 ## 繰り返し回数
 繰り返し回数を指定します。
+
 ## 各パラメータオプション
 チェックした項目に対して最適化が行われます。
 
