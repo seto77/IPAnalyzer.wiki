@@ -20,6 +20,8 @@ Get profileでプロファイルを表示させる。
 オプションを選択・設定して、Optimizeボタンを押すと、最適化が開始
 
 # オプション
+<img src="https://user-images.githubusercontent.com/44538886/180196763-e707ea11-5594-4cfe-876b-6d7d28b775e8.png" width="400">
+
 各パラメータは、指定したステップ(Initial step)で、指定した範囲(Search range)を動きます。
 例えば カメラ長の初期値が100mm、Initial stepが0.05mm、Search rangeが4の場合、99.80, 99.85, 99.90, 99.95, 100.00, 100.05, 100.10, 100.15, 100.20 mm の9(=Search range × 2 + 1)通りのカメラ長を試行します。
 
