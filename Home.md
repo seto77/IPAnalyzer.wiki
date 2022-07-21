@@ -4,5 +4,5 @@ IPAnalyzerの作者の瀬戸です。ユーザーの方々の要望に応えて�
 
 このwikiページでは、IPAnalyzerのケーススタディーを掲載しております。
 
-IPAnalyzerのユーザーの方で、もし、
+このページは、githubユーザーであればだれでも編集可能です。IPAnalyzerのユーザーの方で、もし
 
