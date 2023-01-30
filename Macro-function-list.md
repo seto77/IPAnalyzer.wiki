@@ -1,10 +1,13 @@
 # IPA.Image関数
 ### IPA.Image.NegativeGradient
-表示される画像をネガティブスケールで表示するかを設定/取得します。
+表示される画像をネガティブスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.PositiveGradientと対になる項目です。
 ### IPA.Image.PositiveGradient
-表示される画像をネガティブスケールで表示するかを設定/取得します。
-                p.help.Add("IPA.Image.LinearScale  # True/False. \r\n If true, an image is drawn with liner-scale. \r\n This parameter is a counterpart of 'IPA.Image.LogScale'");
-                p.help.Add("IPA.Image.LogScale   # True/False. \r\n If true, an image is drawn with log-scale. \r\n This parameter is a counterpart of 'IPA.Image.LinerScale'");
+表示される画像をネガティブスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.NegativeGradientと対になる項目です。
+### IPA.Image.LinearScale
+表示される画像をリニアスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.LogScaleと対になる項目です。
+### IPA.Image.LogScale
+表示される画像を対数スケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.LinearScaleと対になる項目です。
+   # True/False. \r\n If true, an image is drawn with log-scale. \r\n This parameter is a counterpart of 'IPA.Image.LinerScale'");
                 p.help.Add("IPA.Image.GrayScale  # True/False. \r\n If true, an image is drawn with gray-scale. \r\n This parameter is a counterpart of 'IPA.Image.ColorScale'");
                 p.help.Add("IPA.Image.ColorScale  # True/False. \r\n If true, an image is drawn with color-scale. \r\n This parameter is a counterpart of 'IPA.Image.GrayScale'");
                 p.help.Add("IPA.Image.Maximum  #  Float. \r\n Set/get maximum level of brightness.");
