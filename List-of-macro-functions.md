@@ -10,7 +10,7 @@
 ### IPA.Image.GrayScale 
 True/False. If true, an image is drawn with gray-scale. This parameter is a counterpart of 'IPA.Image.ColorScale'
 ### IPA.Image.ColorScale  
-# True/False. If true, an image is drawn with color-scale. This parameter is a counterpart of 'IPA.Image.GrayScale'
+True/False. If true, an image is drawn with color-scale. This parameter is a counterpart of 'IPA.Image.GrayScale'
 ### IPA.Image.Maximum 
 Float. Set/get maximum level of brightness.
 ### IPA.Image.Minimum
@@ -81,8 +81,10 @@ Integer. \r\n Set/get a unit of concentric integration mode. 0: Angle(°), 1: d-
 Float. \r\n Set/get a donut radius for radial integration mode
 ### IPA.IntegralProperty.RadialWidth 
 Float. \r\n Set/get a donut width for radial integration mode
-### IPA.IntegralProperty.RadialStep # Float. \r\n Set/get a sector angle (sweep step) for radial integration mode
-### IPA.IntegralProperty.RadialUnit # Integer. \r\n Set/get a unit of concentric integration mode. 0: Angle(°), 2: d-spacing(Å)
+### IPA.IntegralProperty.RadialStep
+Float. \r\n Set/get a sector angle (sweep step) for radial integration mode
+### IPA.IntegralProperty.RadialUnit
+Integer. \r\n Set/get a unit of concentric integration mode. 0: Angle(°), 2: d-spacing(Å)
       
 IPA.Wave関数
 ### IPA.Wave.SetWaveLength(float wavelength)
@@ -124,8 +126,10 @@ Save mask file. \r\n If filename is omitted or invalid, selection dialog will op
 ### IPA.Sequential.Count # Integer.\r\n  Get the number of images
 ### IPA.Sequential.SelectedIndex 
 Integer. \r\n Set or get the selected index of the current sequential image.
-### IPA.Sequential.SelectedIndices # Array of itegers (like 1,3,5,9). \r\n Set or get the selected indices of the current sequential image.
-### IPA.Sequential.SelectIndex(int index) # Set number of selected index.
+### IPA.Sequential.SelectedIndices 
+Array of itegers (like 1,3,5,9). \r\n Set or get the selected indices of the current sequential image.
+### IPA.Sequential.SelectIndex(int index)
+Set number of selected index.
 ### IPA.Sequential.AppendIndex(int index)
 Append selected index to current selections.
 ### IPA.Sequential.SelectIndices(int Start,int End) 
