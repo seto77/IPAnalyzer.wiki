@@ -38,7 +38,7 @@ Mask the right half area.
 ### IPA.Mask.MaskLeft()
 Mask the left half area.
 
-#IPA.Profile関数
+# IPA.Profile関数
 ### IPA.Profile.GetProfile() 
 Get profile.
 ### IPA.Profile.GetProfile(string filename)
@@ -64,7 +64,7 @@ True/False. \r\n If true, the profile will be saved as TSV format
 ### IPA.Profile.SaveProfileAsGSAS  
 True/False. \r\n If true, the profile will be saved as GSAS format
 
-IPA.IntegralProperty関数
+# IPA.IntegralProperty関数
 ### IPA.IntegralProperty.ConcentricIntegration 
 True/False. \r\n If true, the image will be \r\n integrated concentrically (2θ-intensity).
 ### IPA.IntegralProperty.RadialIntegration
@@ -86,13 +86,13 @@ Float. \r\n Set/get a sector angle (sweep step) for radial integration mode
 ### IPA.IntegralProperty.RadialUnit
 Integer. \r\n Set/get a unit of concentric integration mode. 0: Angle(°), 2: d-spacing(Å)
       
-IPA.Wave関数
+# IPA.Wave関数
 ### IPA.Wave.SetWaveLength(float wavelength)
 Set wavelength (float value) of incident beam in nm unit.
 ### IPA.Wave.WaveLength           
 Float. \r\n Set/get wavelength of incident beam in nm unit.
 
-
+# IPA.File関数
 ### IPA.File.GetFileName() 
 Get a fil name. \r\n Returned string is a full path of the selected file.
 ### IPA.File.GetFileNames() 
@@ -101,8 +101,6 @@ Get filenames. \r\n Returned value is a string array, \r\n each of which is a fu
 Get all file names in the directory. \r\n Returned value is a string array, \r\n each of which is a full path of selected files.
 ### IPA.File.GetDirectoryPath() 
  Get a directory path.\r\n Returned string is a full path to the filename.\r\n If filename is omitted, selection dialog will open.
-
-#IPA.FILE関数
 ### IPA.File.ReadImage(string filename)         
 Read image file. \r\n If filename is omitted, selection dialog will open.
 ### IPA.File.ReadImageHDF(string filename, bool Normarize) # Read HDF5 image file. \r\n If filename is omitted, selection dialog will open.
@@ -121,7 +119,7 @@ Read mask file. \r\n If filename is omitted or invalid, selection dialog will op
 ### IPA.File.SaveMask(string filename)           
 Save mask file. \r\n If filename is omitted or invalid, selection dialog will open.
 
-#IPA.Sequential関数
+# IPA.Sequential関数
 ### IPA.Sequential.SequentialImageMode # True/False. Get whether the current file is sequential image or not.
 ### IPA.Sequential.Count # Integer.\r\n  Get the number of images
 ### IPA.Sequential.SelectedIndex 
