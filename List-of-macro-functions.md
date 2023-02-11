@@ -20,7 +20,7 @@
 ### IPA.Image.SetCanvasSize(int Width, int Height) 
 画像の表示倍率をWidth, Height(共に整数)で設定します。
 
-#IPA.Mask関数
+# IPA.Mask関数
 ### IPA.Mask.MaskSpots() 
 画像中のスポットをマスクします。「スポット検出」ボタンと全く同じ動作です。
 ### IPA.Mask.ClearMask() 
