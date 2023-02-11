@@ -8,35 +8,35 @@
 ### IPA.Image.LogScale
 表示される画像を対数スケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.LinearScaleと対になる項目です。
 ### IPA.Image.GrayScale 
-True/False. If true, an image is drawn with gray-scale. This parameter is a counterpart of 'IPA.Image.ColorScale'
+表示される画像をグレースケールで表示するかをTrueかFalseで設定/取得します。
 ### IPA.Image.ColorScale  
-True/False. If true, an image is drawn with color-scale. This parameter is a counterpart of 'IPA.Image.GrayScale'
+表示される画像をカラースケールで表示するかをTrueかFalseで設定/取得します。
 ### IPA.Image.Maximum 
-Float. Set/get maximum level of brightness.
-### IPA.Image.Minimum
-Float. Set/get miniimum level of brightness.
-### IPA.Image.CanvasMagnification 
-Float.Set/get magnification of image.
+画像の最大輝度を実数で設定/取得します。
+### IPA.Image.Maximum 
+画像の最小輝度を実数で設定/取得します。
+### IPA.Image.Magnification
+画像の表示倍率を実数で設定/取得します。
 ### IPA.Image.SetCanvasSize(int Width, int Height) 
-Set canvas size (width and height) of picture box in pixel unit.
+画像の表示倍率をWidth, Height(共に整数)で設定します。
 
 #IPA.Mask関数
 ### IPA.Mask.MaskSpots() 
-Mask spots.
+画像中のスポットをマスクします。「スポット検出」ボタンと全く同じ動作です。
 ### IPA.Mask.ClearMask() 
-Clear the current masks.
+画像中のマスクを全て消去します。「マスクをすべてクリア」と全く同じ動作です。
 ### IPA.Mask.MaskAll()
-Mask all area.
+画像中の全て領域をマスクします。「全ての領域をマスク」と全く同じ動作です。
 ### IPA.Mask.InvertMask()
-Invert the current mask state.
+画像中のマスク領域を反転します。「マスクを反転」と全く同じ動作です。
 ### IPA.Mask.MaskTop()
-Mask the top half area.
+画像中の上半分領域をマスクします。
 ### IPA.Mask.MaskBottom() 
-Mask the bottom half area.
+画像中の下半分領域をマスクします。
 ### IPA.Mask.MaskRight()
-Mask the right half area.
+画像中の右半分領域をマスクします。
 ### IPA.Mask.MaskLeft()
-Mask the left half area.
+画像中の上半分領域をマスクします。
 
 # IPA.Profile関数
 ### IPA.Profile.GetProfile() 
