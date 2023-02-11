@@ -119,29 +119,32 @@
 > 現在のマスク情報を指定したファイル名で保存します。filenameを省略した場合は、ファイルダイアログが開きます。
 
 # IPA.Sequential関数
-### IPA.Sequential.SequentialImageMode # True/False. Get whether the current file is sequential image or not.
-### IPA.Sequential.Count # Integer.\r\n  Get the number of images
+### IPA.Sequential.SequentialImageMode 
+> 現在の開いている画像がシーケンシャルであるかをTrue/Falseで取得します。
+### IPA.Sequential.Count 
+> 現在のシーケンシャル画像に含まれる画像枚数を整数で取得します。
 ### IPA.Sequential.SelectedIndex 
-Integer. \r\n Set or get the selected index of the current sequential image.
+> 現在のシーケンシャル画像の中で選択されている画像番号(0スタート)を整数で取得/設定します。
 ### IPA.Sequential.SelectedIndices 
-Array of itegers (like 1,3,5,9). \r\n Set or get the selected indices of the current sequential image.
+> 現在のシーケンシャル画像の中で選択されている画像番号(0スタート)を整数配列で取得/設定します。複数選択モードの時に使います。
 ### IPA.Sequential.SelectIndex(int index)
-Set number of selected index.
+> 現在のシーケンシャル画像の中で、選択する画像をindex(整数)で設定します。
 ### IPA.Sequential.AppendIndex(int index)
-Append selected index to current selections.
+> 現在のシーケンシャル画像の中で、選択する画像をindex(整数)で追加します。既に選択されている画像はそのままです。
 ### IPA.Sequential.SelectIndices(int Start,int End) 
-Set selected indices (from int_Start to int_End).
-### IPA.Sequential.AppendIndices(int Start,int End) # Append indices (from int_Start to int_End) to current selections
+> 現在のシーケンシャル画像の中で、選択する画像範囲をStartとEnd(整数)で指定します。
+### IPA.Sequential.AppendIndices(int Start,int End) 
+> 現在のシーケンシャル画像の中で、選択する画像範囲をStartとEnd(整数)で追加指定します。既に選択されている画像はそのままです。
 ### IPA.Sequential.MultiSelection
-True/False. \r\n Set or get the state of multi-selection mode.
+> シーケンシャル画像に対して、複数選択モードを有効にするかをTrue/Falseで設定/取得します。
 ### IPA.Sequential.Averaging
-True/False. \r\n Set or get the state of averaging mode .
+> シーケンシャル画像に対して、平均モードを有効にするかをTrue/Falseで設定/取得します。
 ### IPA.Sequential.Target_SelectedImages
-True/False. \r\n If set true, the selected images are targets for 'Get Profile'.
+> シーケンシャル画像に対して、選択画像のみを「一次元化」の対象とするかをTrue/Falseで設定/取得します。
 ### IPA.Sequential.Target_AllImages
-True/False. \r\n If set true, all images are targets for 'Get Profile'.
+> シーケンシャル画像に対して、全画像を「一次元化」の対象とするかをTrue/Falseで設定/取得します。
 ### IPA.Sequential.Target_TopmostImage
-True/False. \r\n If set true, the topmost image will be target for 'Get Profile'.
+> シーケンシャル画像に対して、最初の画像のみを「一次元化」の対象とするかをTrue/Falseで設定/取得します。
         
 # IPA.Detector関数
 ### IPA.Detector.SetCenter(float X, float Y) 
