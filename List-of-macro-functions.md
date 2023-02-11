@@ -148,19 +148,19 @@
         
 # IPA.Detector関数
 ### IPA.Detector.SetCenter(float X, float Y) 
- Set center (direct spot) position in pixel unit.
+> 画像の中心(ダイレクトスポット)位置を実数 X, Y (ピクセル単位)で設定します。
 ### IPA.Detector.CenterX
+> 画像の中心(ダイレクトスポット)のX座標を実数(ピクセル単位)で設定/取得します。
 Float. \r\n Set or get X value of center (direct spot) position in pixel unit.
-### IPA.Detector.CenterY
-Float. \r\n Set or get Y value of center (direct spot) position in pixel unit.
+> 画像の中心(ダイレクトスポット)のY座標を実数(ピクセル単位)で設定/取得します。
 ### IPA.Detector.CameraLength 
-Float. \r\n Set or get camera length in mm unit.
+> カメラ長を実数(mm単位)で設定/取得します。
 ### IPA.Detector.PixelSizeX  
- Float. \r\n Set or get pixel X value (pixel width) in mm unit.
+> 画像ピクセルのX方向のサイズを実数(mm単位)で設定/取得します。
 ### IPA.Detector.PixelSizeY  
- Float. \r\n Set or get pixel Y value (pixel height) in mm unit.
+> 画像ピクセルのY方向のサイズを実数(mm単位)で設定/取得します。
 ### IPA.Detector.PixelKsi  
-Float. \r\n Set or get pixel Ksi value (pixel height) in degree unit.
+> 画像ピクセルの歪Ksiを実数(mm単位)で設定/取得します。
 ### IPA.Detector.TiltPhi
 Float. \r\n Set or get tilt phi value in degree unit.
 ### IPA.Detector.TiltTau
