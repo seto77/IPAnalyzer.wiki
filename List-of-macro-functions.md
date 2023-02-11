@@ -40,29 +40,29 @@
 
 # IPA.Profile関数
 ### IPA.Profile.GetProfile() 
-一次元化を実行します。メインウィンドウ中の「一次元化」ボタンを押すことに相当します。
+> 一次元化を実行します。メインウィンドウ中の「一次元化」ボタンを押すことに相当します。
 ### IPA.Profile.GetProfile(string filename)
-一次元化を実行し、指定したファイル名でプロファイルを保存します。
+> 一次元化を実行し、指定したファイル名でプロファイルを保存します。
 ### IPA.Profile.ConcentricIntegration
-散乱角積算モードで一次元化するかをTrue/Falseで設定/取得します。
+> 散乱角積算モードで一次元化するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.RadialIntegration 
-偏角(方位角)積算モードで一次元化するかをTrue/Falseで設定/取得します。
+> 偏角(方位角)積算モードで一次元化するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.FindCenterBeforeGetProfile
-一次元化の前に中心位置を検索するかをTrue/Falseで設定/取得します。
+> 一次元化の前に中心位置を検索するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.FindSpotsBeforeGetProfile
-一次元化の前にスポット検出をするかをTrue/Falseで設定/取得します。
+> 一次元化の前にスポット検出をするかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SendProfileViaClipboard
-一次元化のデータをクリップボードを通じてPDIndexerに送信するかをTrue/Falseで設定/取得します。
+> 一次元化のデータをクリップボードを通じてPDIndexerに送信するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAfterGetProfile  
-一次元化のデータをファイルとして保存するかをTrue/Falseで設定/取得します。
+> 一次元化のデータをファイルとして保存するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAsPDI
-一次元化のデータをPDI形式のファイルとして保存するかをTrue/Falseで設定/取得します。
+> 一次元化のデータをPDI形式のファイルとして保存するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAsCSV
-一次元化のデータをCSV形式のファイルとして保存するかをTrue/Falseで設定/取得します。
+> 一次元化のデータをCSV形式のファイルとして保存するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAsTSV
-一次元化のデータをTSV形式のファイルとして保存するかをTrue/Falseで設定/取得します。
+> 一次元化のデータをTSV形式のファイルとして保存するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAsGSAS  
-一次元化のデータをGSAS形式のファイルとして保存するかをTrue/Falseで設定/取得します。
+> 一次元化のデータをGSAS形式のファイルとして保存するかをTrue/Falseで設定/取得します。
 
 # IPA.IntegralProperty関数
 ### IPA.IntegralProperty.ConcentricIntegration 
