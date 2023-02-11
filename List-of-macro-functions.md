@@ -44,7 +44,7 @@
 ### IPA.Profile.GetProfile(string filename)
 > 一次元化を実行し、指定したファイル名でプロファイルを保存します。
 ### IPA.Profile.ConcentricIntegration
-> 散乱角積算モードで一次元化するかをTrue/Falseで設定/取得します。
+> 散乱角(2θ角)積算モードで一次元化するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.RadialIntegration 
 > 偏角(方位角)積算モードで一次元化するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.FindCenterBeforeGetProfile
@@ -66,31 +66,29 @@
 
 # IPA.IntegralProperty関数
 ### IPA.IntegralProperty.ConcentricIntegration 
-True/False. \r\n If true, the image will be \r\n integrated concentrically (2θ-intensity).
+> 散乱角(2θ角)積算モードで一次元化するかをTrue/Falseで設定/取得します。
 ### IPA.IntegralProperty.RadialIntegration
-True/False. \r\n If true, the image will be \r\nintegrated radially (pizza-cut or cake-pattern).
+> 偏角(方位角)積算モードで一次元化するかをTrue/Falseで設定/取得します。
 ### IPA.IntegralProperty.ConcentricStart
-Float. \r\n Set/get start value for concentric integration mode.
+> 散乱角(2θ角)積算モードでの開始値を実数でで設定/取得します。
 ### IPA.IntegralProperty.ConcentricEnd
-Float. \r\n Set/get end value for concentric integration mode.
-### IPA.IntegralProperty.ConcentricStart 
-Float. \r\n Set/get step value for concentric integration mode.
+> 散乱角(2θ角)積算モードでの終了値を実数でで設定/取得します。
+### IPA.IntegralProperty.ConcentricStep 
+> 散乱角(2θ角)積算モードでのステップを実数でで設定/取得します。
 ### IPA.IntegralProperty.ConcentricUnit
-Integer. \r\n Set/get a unit of concentric integration mode. 0: Angle(°), 1: d-spacing(Å), 2: Length (mm)
+> 散乱角(2θ角)積算モードでの単位で整数で設定/取得します。 0: 角度(°), 1: d値(Å), 2: 距離(mm)
 ### IPA.IntegralProperty.RadialRadius
-Float. \r\n Set/get a donut radius for radial integration mode
+> 偏角(方位角)積算モードでの計算対象の散乱角(ドーナッツの半径)を実数で設定/取得します。
 ### IPA.IntegralProperty.RadialWidth 
-Float. \r\n Set/get a donut width for radial integration mode
+> 偏角(方位角)積算モードでの計算対象の散乱角範囲(ドーナッツの幅)を実数で設定/取得します。
 ### IPA.IntegralProperty.RadialStep
-Float. \r\n Set/get a sector angle (sweep step) for radial integration mode
-### IPA.IntegralProperty.RadialUnit
-Integer. \r\n Set/get a unit of concentric integration mode. 0: Angle(°), 2: d-spacing(Å)
+> 偏角(方位角)積算モードでの偏角(方位角)方向のステップを実数で設定/取得します。
       
 # IPA.Wave関数
 ### IPA.Wave.SetWaveLength(float wavelength)
-Set wavelength (float value) of incident beam in nm unit.
+> 入射波の波長を実数(単位はnm)で設定します。
 ### IPA.Wave.WaveLength           
-Float. \r\n Set/get wavelength of incident beam in nm unit.
+> 入射波の波長を実数(単位はnm)で設定/取得します。
 
 # IPA.File関数
 ### IPA.File.GetFileName() 
