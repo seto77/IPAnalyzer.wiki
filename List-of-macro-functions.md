@@ -92,30 +92,31 @@
 
 # IPA.File関数
 ### IPA.File.GetFileName() 
-Get a fil name. \r\n Returned string is a full path of the selected file.
+> ファイルダイアログが表示され、任意のファイルを選択すると、そのファイル名(フルパス)が文字列として取得できます。
 ### IPA.File.GetFileNames() 
-Get filenames. \r\n Returned value is a string array, \r\n each of which is a full path of selected files.
+> ファイルダイアログが表示され、任意のファイルを選択(複数可)すると、そのファイル名(フルパス)の配列が取得できます。
 ### IPA.File.GetAllFileNames()
-Get all file names in the directory. \r\n Returned value is a string array, \r\n each of which is a full path of selected files.
-### IPA.File.GetDirectoryPath() 
- Get a directory path.\r\n Returned string is a full path to the filename.\r\n If filename is omitted, selection dialog will open.
+> フォルダーダイアログが表示され、任意のフォルダーを選択すると、そのフォルダーに含まれるすべてのファイル名(フルパス)の配列が取得できます。
+### IPA.File.GetDirectoryPath(string filename) 
+> 指定したファイルの存在するパス名が取得できます。filenameを省略した場合は、ファイルダイアログが開きます。
 ### IPA.File.ReadImage(string filename)         
-Read image file. \r\n If filename is omitted, selection dialog will open.
-### IPA.File.ReadImageHDF(string filename, bool Normarize) # Read HDF5 image file. \r\n If filename is omitted, selection dialog will open.
+> 指定したファイルをイメージとして開きます。filenameを省略した場合は、ファイルダイアログが開きます。
+### IPA.File.ReadImageHDF(string filename, bool Normarize) 
+> 指定したファイルをHDFイメージとして開きます。filenameを省略した場合は、ファイルダイアログが開きます。
 ### IPA.File.SaveImageAsTIFF(string filename)
-Save image file as Tiff format. \r\n If filename is omitted, selection dialog will open.
+> 表示されている画像を指定したファイル名でTIFFイメージとして保存します。filenameを省略した場合は、ファイルダイアログが開きます。
 ### IPA.File.SaveImageAsPNG(string filename)
-Save image file as PNG format. \r\n If filename is omitted, selection dialog will open.
+> 表示されている画像を指定したファイル名でPNGイメージとして保存します。filenameを省略した場合は、ファイルダイアログが開きます。
 ### IPA.File.SaveImageAsIPA(string filename)    
-Save image file as IPA format. \r\n If filename is omitted, selection dialog will open.
+> 表示されている画像を指定したファイル名でIPAイメージとして保存します。filenameを省略した場合は、ファイルダイアログが開きます。
 ### IPA.File.ReadParameter(string filename)
-Read parameter file. \r\n If filename is omitted or invalid, selection dialog will open.
+> 指定したファイルをパラメータ情報として開きます。filenameを省略した場合は、ファイルダイアログが開きます。
 ### IPA.File.SaveParameter(string filename)
-Save parameter file. \r\n If filename is omitted or invalid, selection dialog will open.
+> 現在のパラメータ情報を指定したファイル名で保存します。filenameを省略した場合は、ファイルダイアログが開きます。
 ### IPA.File.ReadMask(string filename)           
-Read mask file. \r\n If filename is omitted or invalid, selection dialog will open.
+> 指定したファイルをマスク情報として開きます。filenameを省略した場合は、ファイルダイアログが開きます。
 ### IPA.File.SaveMask(string filename)           
-Save mask file. \r\n If filename is omitted or invalid, selection dialog will open.
+> 現在のマスク情報を指定したファイル名で保存します。filenameを省略した場合は、ファイルダイアログが開きます。
 
 # IPA.Sequential関数
 ### IPA.Sequential.SequentialImageMode # True/False. Get whether the current file is sequential image or not.
