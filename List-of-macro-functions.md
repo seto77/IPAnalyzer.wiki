@@ -2,23 +2,23 @@
 ### IPA.Image.NegativeGradient
 > 表示される画像をネガティブスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.PositiveGradientと対になる項目です。
 ### IPA.Image.PositiveGradient
-表示される画像をネガティブスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.NegativeGradientと対になる項目です。
+> 表示される画像をネガティブスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.NegativeGradientと対になる項目です。
 ### IPA.Image.LinearScale
-表示される画像をリニアスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.LogScaleと対になる項目です。
+> 表示される画像をリニアスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.LogScaleと対になる項目です。
 ### IPA.Image.LogScale
-表示される画像を対数スケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.LinearScaleと対になる項目です。
+> 表示される画像を対数スケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.LinearScaleと対になる項目です。
 ### IPA.Image.GrayScale 
-表示される画像をグレースケールで表示するかをTrueかFalseで設定/取得します。
+> 表示される画像をグレースケールで表示するかをTrueかFalseで設定/取得します。
 ### IPA.Image.ColorScale  
-表示される画像をカラースケールで表示するかをTrueかFalseで設定/取得します。
+> 表示される画像をカラースケールで表示するかをTrueかFalseで設定/取得します。
 ### IPA.Image.Maximum 
-画像の最大輝度を実数で設定/取得します。
+> 画像の最大輝度を実数で設定/取得します。
 ### IPA.Image.Maximum 
-画像の最小輝度を実数で設定/取得します。
+> 画像の最小輝度を実数で設定/取得します。
 ### IPA.Image.Magnification
-画像の表示倍率を実数で設定/取得します。
+> 画像の表示倍率を実数で設定/取得します。
 ### IPA.Image.SetCanvasSize(int Width, int Height) 
-画像の表示倍率をWidth, Height(共に整数)で設定します。
+> 画像の表示倍率をWidth, Height(共に整数)で設定します。
 
 # IPA.Mask関数
 ### IPA.Mask.MaskSpots() 
