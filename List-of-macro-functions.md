@@ -160,9 +160,9 @@ Float. \r\n Set or get X value of center (direct spot) position in pixel unit.
 ### IPA.Detector.PixelSizeY  
 > 画像ピクセルのY方向のサイズを実数(mm単位)で設定/取得します。
 ### IPA.Detector.PixelKsi  
-> 画像ピクセルの歪Ksiを実数(mm単位)で設定/取得します。
+> 画像ピクセルの歪量Ksiを実数(°単位)で設定/取得します。
 ### IPA.Detector.TiltPhi
-Float. \r\n Set or get tilt phi value in degree unit.
+> 検出器の傾き量Phiを実数(°単位)で設定/取得します。
 ### IPA.Detector.TiltTau
-Float. \r\n Set or get tilt tau value in degree unit.
+> 検出器の傾き量Tauを実数(°単位)で設定/取得します。
       
