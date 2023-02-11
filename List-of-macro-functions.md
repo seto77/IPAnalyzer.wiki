@@ -1,6 +1,6 @@
 # IPA.Image関数
 ### IPA.Image.NegativeGradient
-表示される画像をネガティブスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.PositiveGradientと対になる項目です。
+  表示される画像をネガティブスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.PositiveGradientと対になる項目です。
 ### IPA.Image.PositiveGradient
 表示される画像をネガティブスケールで表示するかをTrueかFalseで設定/取得します。IPA.Image.NegativeGradientと対になる項目です。
 ### IPA.Image.LinearScale
