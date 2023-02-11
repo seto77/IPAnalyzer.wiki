@@ -40,29 +40,29 @@
 
 # IPA.Profile関数
 ### IPA.Profile.GetProfile() 
-Get profile.
+一次元化を実行します。メインウィンドウ中の「一次元化」ボタンを押すことに相当します。
 ### IPA.Profile.GetProfile(string filename)
-Get profile. \r\n Profile will be saved to the assigned filename
+一次元化を実行し、指定したファイル名でプロファイルを保存します。
 ### IPA.Profile.ConcentricIntegration
-True/False. \r\n If true, the image will be \r\n integrated concentrically (2θ-intensity).
+散乱角積算モードで一次元化するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.RadialIntegration 
-True/False. \r\n If true, the image will be \r\nintegrated radially (pizza-cut).
+偏角(方位角)積算モードで一次元化するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.FindCenterBeforeGetProfile
-True/False. \r\n If true, 'Find Center' will be \r\n executed before 'Get Profile'
+一次元化の前に中心位置を検索するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.FindSpotsBeforeGetProfile
-True/False. \r\n If true, 'Mask Spots' will be \r\n executed before 'Get Profile'
+一次元化の前にスポット検出をするかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SendProfileViaClipboard
-True/False. \r\n If true, the profile will be sent to PDIndexer via clipboard
+一次元化のデータをクリップボードを通じてPDIndexerに送信するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAfterGetProfile  
-True/False. \r\n If true, the profile will be saved after 'Get Profile'
+一次元化のデータをファイルとして保存するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAsPDI
-True/False. \r\n If true, the profile will be saved as PDI format
+一次元化のデータをPDI形式のファイルとして保存するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAsCSV
-True/False. \r\n If true, the profile will be saved as CSV format
+一次元化のデータをCSV形式のファイルとして保存するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAsTSV
-True/False. \r\n If true, the profile will be saved as TSV format
+一次元化のデータをTSV形式のファイルとして保存するかをTrue/Falseで設定/取得します。
 ### IPA.Profile.SaveProfileAsGSAS  
-True/False. \r\n If true, the profile will be saved as GSAS format
+一次元化のデータをGSAS形式のファイルとして保存するかをTrue/Falseで設定/取得します。
 
 # IPA.IntegralProperty関数
 ### IPA.IntegralProperty.ConcentricIntegration 
